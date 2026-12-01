@@ -1,0 +1,20 @@
+{
+	"id": "claude-vault-bridge",
+	"name": "Claude Vault Bridge",
+	"version": "1.0.0",
+	"changes": [],
+	"tip": "Run Open vault bridge workbench from the command palette to compile scoped CLAUDE.md packets and write session diffs back to your vault.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Claude Vault Bridge is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-graph-rag",
+			"name": "Vault Graph RAG",
+			"blurb": "Local knowledge-graph retrieval with 2-hop backlink expansion and context packs."
+		},
+		{
+			"id": "agent-vault-checkpoint",
+			"name": "Agent Vault Checkpoint",
+			"blurb": "Snapshot vault state and roll back AI agent edits cleanly."
+		}
+	]
+}

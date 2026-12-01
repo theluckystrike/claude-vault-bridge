@@ -1,0 +1,11 @@
+{
+	"id": "claude-vault-bridge",
+	"name": "Claude Vault Bridge",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Two-way local bridge connecting vaults to Claude Code, Cursor, and Codex with scoped instruction packets and session diffs.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}
