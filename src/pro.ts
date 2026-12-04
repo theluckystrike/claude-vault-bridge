@@ -12,8 +12,8 @@ export const UPGRADE_COMMAND_NAME = `Upgrade to ${PRO_LABEL}`;
 export const SPONSORS: SponsorsConfig = {
 	clientId: 'Ov23lic5UPGPZqhBlBGg',
 	sponsorLogin: 'theluckystrike',
-	minMonthlyUsd: 5,
-	oneTimeUsd: 15,
+	minMonthlyUsd: 9,
+	oneTimeUsd: 29,
 	oneTimeMonths: 0,
 	scope: 'read:user',
 };
@@ -21,7 +21,7 @@ export const SPONSORS: SponsorsConfig = {
 export const PRO_UI = {
 	proSummary:
 		'Pro adds multi-target AGENTS.md, Cursor rules, and Codex bundle compilation, expanded 32,000-token budgets, cross-session conflict tracking, and direct vault write-back.',
-	priceText: 'Sponsor $5 a month, or $15 once ($15 locks lifetime access before Dec 31, then $29).',
+	priceText: 'Sponsor $9 a month, or $29 once ($29 locks lifetime access before Dec 31, then $29).',
 };
 
 export const MULTI_TARGET_PRO_LEAD = `Multi-target AGENTS.md, Cursor rules, and Codex compilation requires ${PRO_LABEL}.`;
